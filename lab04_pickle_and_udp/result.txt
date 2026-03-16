@@ -1,0 +1,19 @@
+=== PICKLE APPLICATION ===
+=== терминал pickle-сервера ===
+ickle server is listening on port 9090
+Client connected from ('127.0.0.1', 57406)
+Received 72 bytes
+Pickle server finished
+=== терминал pickle-клиента ===
+riginal object: {'name': 'alice', 'n': 42, 'city': 'Moscow', 'scores': [10, 9, 8]}
+Serialized 72 bytes
+Echo received: {'name': 'alice', 'n': 42, 'city': 'Moscow', 'scores': [10, 9, 8]}
+=== UDP APPLICATION ===
+=== терминал udp-сервера ===
+UDP server is listening on port 9091
+Received from ('127.0.0.1', 46099): hello udp
+Echoed back to ('127.0.0.1', 46099)
+=== терминал udp-клиента ===
+ending: hello udp
+Echo from ('127.0.0.1', 9091): hello udp
+

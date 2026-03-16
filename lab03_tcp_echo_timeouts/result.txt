@@ -1,0 +1,16 @@
+=== терминал сервера ===
+server is listening on 9090
+no client, listening again
+new client ('127.0.0.1', 55830)
+received Hello lab3
+client left
+no client, listening again
+=== терминал клиента ===
+message (exit to quit): Hello lab3
+echo Hello lab3
+=== тест таймаута сервера ===
+(после 30 секунд без клиента)
+no client, listening again
+=== тест SO_REUSEADDR ===
+(перезапуск сервера сразу после остановки)
+server is listening on 9090

@@ -1,0 +1,26 @@
+=== терминал сервера ===
+erver is listening
+new client accepted ('127.0.0.1', 60704)
+received Hello
+received How are you?
+received exit
+client left, waiting for next
+new client accepted ('127.0.0.1', 53280)
+received I am a new client
+received I like you
+received exit
+client left, waiting for next
+=== терминал клиента (первый сеанс) ===
+message (exit to quit): Hello
+echo Hello
+message (exit to quit): How are you?
+echo How are you?
+message (exit to quit): exit
+
+=== терминал клиента (второй сеанс) ===
+essage (exit to quit): I am a new client
+echo I am a new client
+message (exit to quit): I like you
+echo I like you
+message (exit to quit): exit
+

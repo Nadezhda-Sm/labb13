@@ -1,0 +1,48 @@
+=== БАНКОВСКИЙ СЕРВЕР ===
+ank server listening on port 9092
+Client connected from ('127.0.0.1', 58700)
+Received: {"action": "balance"}
+Sent: {"ok": true, "balance": 0}
+Client disconnected
+Client connected from ('127.0.0.1', 36460)
+Received: {"action": "deposit 1000"}
+Sent: {"ok": false, "error": "Unknown action: deposit 1000"}
+Client disconnected
+Client connected from ('127.0.0.1', 60544)
+Received: {"action": "balance"}
+Sent: {"ok": true, "balance": 0}
+Client disconnected
+Client connected from ('127.0.0.1', 60740)
+Received: {"action": "deposit", "amount": 1000}
+Sent: {"ok": true, "balance": 1000}
+Client disconnected
+Client connected from ('127.0.0.1', 43940)
+Received: {"action": "balance"}
+Sent: {"ok": true, "balance": 1000}
+Client disconnected
+Client connected from ('127.0.0.1', 47676)
+Received: {"action": "withdraw", "amount": 300}
+Sent: {"ok": true, "balance": 700}
+Client disconnected
+=== КЛИЕНТ ===
+Action (balance / deposit / withdraw): balance
+Balance: 0
+mint@mint-VirtualBox:~/socket/lab05_bank_json$ python3 client.py
+Action (balance / deposit / withdraw): deposit 1000
+Error: Unknown action: deposit 1000
+mint@mint-VirtualBox:~/socket/lab05_bank_json$ python3 client.py
+Action (balance / deposit / withdraw): balance
+Balance: 0
+mint@mint-VirtualBox:~/socket/lab05_bank_json$ python3 client.py
+Action (balance / deposit / withdraw): deposit
+Amount: 1000
+Balance: 1000
+mint@mint-VirtualBox:~/socket/lab05_bank_json$ python3 client.py
+Action (balance / deposit / withdraw): balance
+Balance: 1000
+mint@mint-VirtualBox:~/socket/lab05_bank_json$ python3 client.py
+Action (balance / deposit / withdraw): withdraw
+Amount: 300
+Balance: 700
+mint@mint-VirtualBox:~/socket/lab05_bank_json$ 
+
